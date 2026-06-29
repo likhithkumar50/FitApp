@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap');
+
+:root {
+  /* Colors - Heirloom Zest Palette */
+  --primary: #F26B38;
+  --primary-container: #a93702;
+  --on-primary: #ffffff;
+  
+  --secondary: #1B3022;
+  --secondary-container: #4d6453;
+  --on-secondary: #ffffff;
+  
+  --tertiary: #829c78;
+  --on-tertiary: #1d3317;
+  
+  --background: #fef9f1;
+  --surface: #fef9f1;
+  --surface-dim: #ded9d2;
+  --surface-bright: #fef9f1;
+  --surface-container: #f2ede5;
+  --surface-container-high: #ece8e0;
+  --surface-container-highest: #e7e2da;
+  --surface-container-low: #f8f3eb;
+  --surface-container-lowest: #ffffff;
+  
+  --on-surface: #1d1c17;
+  --on-surface-variant: #58423a;
+  --outline: #8c7168;
+  --outline-variant: #e0c0b5;
+
+  /* Typography */
+  --font-heading: 'Newsreader', serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing (Breathing Layout) */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 32px;
+  --spacing-lg: 64px;
+  --spacing-xl: 120px;
+  --container-max: 1280px;
+
+  /* Radius (Organic Softness) */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows (Ambient, no harsh drops) */
+  --shadow-ambient: 0 8px 30px rgba(29, 28, 23, 0.04);
+  --shadow-hover: 0 12px 40px rgba(29, 28, 23, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--background);
+  color: var(--on-surface);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--on-surface);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: var(--font-body);
+  transition: all 0.3s ease;
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+/* Agrarian Editorial Components */
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--on-primary);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  box-shadow: var(--shadow-ambient);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-container) 100%);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.btn-secondary {
+  background-color: var(--secondary);
+  color: var(--on-secondary);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+}
+
+.btn-secondary:hover {
+  background-color: var(--secondary-container);
+}
+
+.badge-sale {
+  background-color: var(--primary);
+  color: var(--on-primary);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+
+.chip {
+  background-color: var(--tertiary);
+  color: var(--on-tertiary);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-block;
+  margin-right: 8px;
+}
